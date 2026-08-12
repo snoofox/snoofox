@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://i.postimg.cc/5tZPddkH/lain-wave.png" width="380" alt="lain wave"/>
-</p>
+<img src="https://i.postimg.cc/5tZPddkH/lain-wave.png" width="380" alt="lain wave"/>
 
 ```
 hey. i'm ashwin
@@ -10,19 +8,17 @@ but somehow do.
 currently writing code in **TypeScript** · **Go** · **Python**
 ```
 
-### 🔨 currently
+### building
 
-building **[tokio](https://trytokio.in)**: the stylist that knows you
+building **[tokio](https://trytokio.in)** — the stylist that knows you
 connects your taste, your wardrobe, and real prices so you decide what to wear, what to buy, and when to buy it
 
 ---
 
-### 🌐 connect
+### connect
 
 [portfolio](https://snoofox.github.io) · [telegram](https://telegram.me/snoofox_py)
 
 ---
 
-> premature optimization is the root of all evil. learned it the hard way
-
-☕ <a href="https://www.buymeacoffee.com/shoto">buy me a coffee</a> if you like what I build
+☕ <a href="https://www.buymeacoffee.com/shoto">buy me a coffee</a> if you like what i build
