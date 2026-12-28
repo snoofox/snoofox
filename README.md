@@ -1,7 +1,7 @@
 <img src="https://i.postimg.cc/5tZPddkH/lain-wave.png" width="380" alt="lain wave"/>
 
 ```
-hey. i'm ashwin
+hey. i'm ash
 i build things that shouldn't quite work,
 but somehow do.
 
