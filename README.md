@@ -18,7 +18,3 @@ connects your taste, your wardrobe, and real prices so you decide what to wear, 
 ### connect
 
 [portfolio](https://snoofox.github.io) · [telegram](https://telegram.me/snoofox_py)
-
----
-
-☕ <a href="https://www.buymeacoffee.com/shoto">buy me a coffee</a> if you like what i build
